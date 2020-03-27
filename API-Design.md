@@ -87,7 +87,7 @@ Response: `Researcher Object`
 {
    articleId: String unique,
    title: String,
-   citation: [String],
+   citations: [String],
    url: String,
    publishYear: int
 }
