@@ -1,1 +1,1 @@
-Welcome to the graphademic wiki!
+[API Design](https://github.com/Roxanne1225/graphademic/wiki/API-Design)
