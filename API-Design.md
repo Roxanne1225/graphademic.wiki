@@ -8,9 +8,9 @@ https://wiki.illinois.edu/wiki/display/CS411AASP20/DB+Mismanagement+System+-+ER+
 
 ***
 
-`GET /articles?<query string>`
+`GET /articles/?<query string>`//I want to limit the search field to be 'article title' only.(only support precise searching since our project is not a search engine. Its main functionality is to explore the relationship between articles and researchers)
 
-Response: `Article Object`
+Response: `Article Query Object`
 
 ***
 
@@ -22,7 +22,7 @@ Response: `Article Object`
 
 ***
 
-`GET /articles/<articleId>`
+`GET /articles/<articleName>`//replace researcherId with articleName. I think in practice, people tend to search by name
 
 Response: `Article Object`
 
@@ -46,9 +46,9 @@ Response: `Article Object`
 
 ***
 
-`GET /researchers?<query string>`
+`GET /researchers/?<query string>`//researcher searching. I want to limit the search field to be 'name' only.
 
-Response: `Researcher Object` 
+Response: `Researcher Query Object` 
 
 ***
 
@@ -60,7 +60,7 @@ Response: `Researcher Object`
 
 ***
 
-`GET /researchers/<researcherId>`
+`GET /researchers/<researcherName>`//replace researcherId with researcherName. I think in practice, people tend to search by name
 
 Response: `Researcher Object`
 
@@ -81,23 +81,37 @@ Response: `Researcher Object`
 ***
 
 ## Objects
-
+//update Article Object according to database schema
 ### Article Object
 ```
-{
-   articleId: String unique,
-   title: String,
-   citations: [String],
-   url: String,
-   publishYear: int
+{articleId: String unique,
+title: String,
+authors:[string],
+publishYear: int,
+url: String,
+citations: int,//number of articles that cite this article
+field: String
 }
 ````
 
 ### Researcher Object
 ```
-{
-   researcherId: String unique,
-   name: String,
-   institute: String
+{researcherId: String unique,
+name: String,
+homePage: String,
+institute: String
+}
+```
+### Article Query Object
+```
+{authorInfo: [{name:string,otherHighlyCitedArticles:[string]}],
+fieldInfo:[string] //list of highly cited articles in the same subject
+}
+```
+### Researcher Query Object
+```
+{basicInfo: Researcher Object,
+paperInfo:[string],//list of highly cited articles of this researcher
+partnerInfo:[string]//list of name of highly related researchers
 }
 ```
