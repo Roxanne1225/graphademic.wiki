@@ -8,7 +8,7 @@ https://wiki.illinois.edu/wiki/display/CS411AASP20/DB+Mismanagement+System+-+ER+
 
 ***
 
-`GET /articles/?<query string>`//I want to limit the search field to be 'article title' only.(only support precise searching since our project is not a search engine. Its main functionality is to explore the relationship between articles and researchers)
+`GET /articles/?<query string>`//I want to limit the search field to be 'articleName' only.(only support precise searching since our project is not a search engine. Its main functionality is to explore the relationship between articles and researchers)
 
 Response: `Article Query Object`
 
