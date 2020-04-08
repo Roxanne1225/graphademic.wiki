@@ -98,7 +98,7 @@ field: String
 ```
 {researcherId: String unique,
 name: String,
-homePage: String,
+picture_url: String,//url refering to their photo
 institute: String
 }
 ```
