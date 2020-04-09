@@ -30,7 +30,7 @@ Response: `Article Object`
 
 `PUT /articles/<articleId>`
 
-Request Body: partial `Article Object`//no authors,if you want to update authors, must delete and and.
+Request Body: partial `Article Object`//no authors,if you want to update authors, must delete and add.
 
 Response: `Article Object`
 
