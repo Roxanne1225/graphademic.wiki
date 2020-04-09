@@ -16,9 +16,9 @@ Response: `Article Query Object`
 
 `POST /articles`
 
-Request Body: partial `Article Object`
+Request Body: partial `Article Object`//no id, because id is auto increasing in the database
 
-Response: `Article Object` 
+Response: String//'OK' if successfully added; otherwise, 'The article has existed'
 
 ***
 
