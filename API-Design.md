@@ -18,7 +18,7 @@ Response: `Article Query Object`
 
 Request Body: partial `Article Object`//no id, because id is auto increasing in the database
 
-Response: String//'OK' if successfully added; otherwise, 'The article has existed'
+Response: String//'OK' if successfully added; otherwise, 'Fail, Try later'
 
 ***
 
