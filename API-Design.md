@@ -54,7 +54,7 @@ Response: `Researcher Query Object`
 
 `POST /researchers`
 
-Request Body: partial `Researcher Object`
+Request Body: partial `Researcher Object`//no id, because it's auto-increasing in database
 
 Response: `Researcher Object`
 
