@@ -32,13 +32,14 @@ Response: `Article Object`
 
 Request Body: partial `Article Object`//no authors,if you want to update authors, must delete and add. and no id in this object.
 
-Response: `Article Object`
+Response: String//'OK' if successfully added; otherwise, 'Fail, Try later'
+
 
 ***
 
 `DELETE /articles/<articleId>`
 
-Response: `Article Object`
+Response: String//'OK' if successfully added; otherwise, 'Fail, Try later'
 
 ***
 
