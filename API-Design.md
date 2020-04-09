@@ -90,7 +90,7 @@ authors:[string],
 publishYear: int,
 url: String,
 citations: int,//number of articles that cite this article
-field: String
+fieldID: String//FID,users can choose a id in frontend.(like scroll-down list)
 }
 ````
 
